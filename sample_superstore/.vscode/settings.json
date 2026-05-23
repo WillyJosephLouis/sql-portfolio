@@ -1,0 +1,16 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "Superstore",
+            "database": "${workspaceFolder:sample_superstore}/superstore.db"
+        },
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "superstore.db",
+            "database": "${workspaceFolder:sample_superstore}/superstore.db"
+        }
+    ]
+}
